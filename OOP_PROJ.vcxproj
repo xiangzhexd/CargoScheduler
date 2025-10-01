@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{7fc97bd3-55e0-45af-9847-3c0ed8fb40e7}</ProjectGuid>
+    <RootNamespace>OOPPROJ</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Cargo.h" />
+    <ClInclude Include="CargoCruiser.h" />
+    <ClInclude Include="CargoFactory.h" />
+    <ClInclude Include="CargoSerializer.h" />
+    <ClInclude Include="CargoStorage.h" />
+    <ClInclude Include="ConsolidationLogic.h" />
+    <ClInclude Include="CsvParser.h" />
+    <ClInclude Include="FileManager.h" />
+    <ClInclude Include="Freight.h" />
+    <ClInclude Include="FreightCargoLoader.h" />
+    <ClInclude Include="FreightSerializer.h" />
+    <ClInclude Include="FreightFactory.h" />
+    <ClInclude Include="FreightStorage.h" />
+    <ClInclude Include="HazardousCargo.h" />
+    <ClInclude Include="HazardousFreight.h" />
+    <ClInclude Include="IAssignCargoFreight.h" />
+    <ClInclude Include="ICapacityCheckFreight.h" />
+    <ClInclude Include="ICargo.h" />
+    <ClInclude Include="ICargoStore.h" />
+    <ClInclude Include="IExpirableCargo.h" />
+    <ClInclude Include="IFreight.h" />
+    <ClInclude Include="IFreightStore.h" />
+    <ClInclude Include="ISchedulerLogic.h" />
+    <ClInclude Include="ISerializableCargo.h" />
+    <ClInclude Include="ISerializableFreight.h" />
+    <ClInclude Include="ISharableCargo.h" />
+    <ClInclude Include="IValidatableCargo.h" />
+    <ClInclude Include="IValidatableFreight.h" />
+    <ClInclude Include="MegaCarrier.h" />
+    <ClInclude Include="MiniMover.h" />
+    <ClInclude Include="PerishableCargo.h" />
+    <ClInclude Include="Prompt.h" />
+    <ClInclude Include="RefrigeratedFreight.h" />
+    <ClInclude Include="DestinationGroupLogic.h" />
+    <ClInclude Include="SchedulerFactory.h" />
+    <ClInclude Include="SchedulerGenerator.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Cargo.cpp" />
+    <ClCompile Include="CargoCruiser.cpp" />
+    <ClCompile Include="CargoFactory.cpp" />
+    <ClCompile Include="CargoFactoryRegistration.cpp" />
+    <ClCompile Include="CargoSerializer.cpp" />
+    <ClCompile Include="CargoStorage.cpp" />
+    <ClCompile Include="ConsolidationLogic.cpp" />
+    <ClCompile Include="CsvParser.cpp" />
+    <ClCompile Include="FileManager.cpp" />
+    <ClCompile Include="Freight.cpp" />
+    <ClCompile Include="FreightCargoLoader.cpp" />
+    <ClCompile Include="FreightSerializer.cpp" />
+    <ClCompile Include="FreightFactory.cpp" />
+    <ClCompile Include="FreightFactoryRegistration.cpp" />
+    <ClCompile Include="FreightStorage.cpp" />
+    <ClCompile Include="HazardousCargo.cpp" />
+    <ClCompile Include="HazardousFreight.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="MegaCarrier.cpp" />
+    <ClCompile Include="MiniMover.cpp" />
+    <ClCompile Include="PerishableCargo.cpp" />
+    <ClCompile Include="Prompt.cpp" />
+    <ClCompile Include="RefrigeratedFreight.cpp" />
+    <ClCompile Include="DestinationGroupLogic.cpp" />
+    <ClCompile Include="SchedulerFactory.cpp" />
+    <ClCompile Include="SchedulerGenerator.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

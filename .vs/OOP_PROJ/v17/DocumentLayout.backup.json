@@ -1,0 +1,1003 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousFreight.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:HazardousFreight.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousCargo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:HazardousCargo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISchedulerLogic.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:ISchedulerLogic.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISerializableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:ISerializableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\SchedulerFactory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:SchedulerFactory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MiniMover.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:MiniMover.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IValidatableFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:IValidatableFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Prompt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:Prompt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\RefrigeratedFreight.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:RefrigeratedFreight.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MegaCarrier.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:MegaCarrier.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\PerishableCargo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:PerishableCargo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoStorage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CargoStorage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightFactory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FreightFactory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\DestinationGroupLogic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:DestinationGroupLogic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightCargoLoader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FreightCargoLoader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightStorage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FreightStorage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Freight.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:Freight.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightFactoryRegistration.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FreightFactoryRegistration.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoFactoryRegistration.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CargoFactoryRegistration.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MiniMover.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:MiniMover.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\SchedulerFactory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:SchedulerFactory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoSerializer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CargoSerializer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightSerializer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FreightSerializer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Freight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:Freight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Cargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:Cargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoFactory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CargoFactory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoCruiser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CargoCruiser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CsvParser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CsvParser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ConsolidationLogic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:ConsolidationLogic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoCruiser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CargoCruiser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ICargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:ICargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:IFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Prompt.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:Prompt.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FileManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FileManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Cargo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:Cargo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IFreightStore.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:IFreightStore.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IExpirableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:IExpirableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISerializableFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:ISerializableFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ConsolidationLogic.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:ConsolidationLogic.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CsvParser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CsvParser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\DestinationGroupLogic.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:DestinationGroupLogic.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\SchedulerGenerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:SchedulerGenerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISharableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:ISharableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightCargoLoader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FreightCargoLoader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightStorage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FreightStorage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoStorage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CargoStorage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ICargoStore.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:ICargoStore.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoSerializer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:CargoSerializer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightSerializer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FreightSerializer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MegaCarrier.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:MegaCarrier.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightFactory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FreightFactory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IAssignCargoFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:IAssignCargoFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:HazardousCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FileManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:FileManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ICapacityCheckFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:ICapacityCheckFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:HazardousFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\RefrigeratedFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:RefrigeratedFreight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IValidatableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:IValidatableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\PerishableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FC97BD3-55E0-45AF-9847-3C0ED8FB40E7}|OOP_PROJ.vcxproj|solutionrelative:PerishableCargo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Prompt.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Prompt.cpp",
+              "RelativeDocumentMoniker": "Prompt.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Prompt.cpp",
+              "RelativeToolTip": "Prompt.cpp",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAiwM8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-14T07:10:21.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IValidatableFreight.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IValidatableFreight.h",
+              "RelativeDocumentMoniker": "IValidatableFreight.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IValidatableFreight.h",
+              "RelativeToolTip": "IValidatableFreight.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T10:23:57.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MiniMover.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MiniMover.h",
+              "RelativeDocumentMoniker": "MiniMover.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MiniMover.h",
+              "RelativeToolTip": "MiniMover.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-25T07:52:09.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SchedulerFactory.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\SchedulerFactory.h",
+              "RelativeDocumentMoniker": "SchedulerFactory.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\SchedulerFactory.h",
+              "RelativeToolTip": "SchedulerFactory.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-24T14:41:36.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ISerializableCargo.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISerializableCargo.h",
+              "RelativeDocumentMoniker": "ISerializableCargo.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISerializableCargo.h",
+              "RelativeToolTip": "ISerializableCargo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T08:41:11.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ISchedulerLogic.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISchedulerLogic.h",
+              "RelativeDocumentMoniker": "ISchedulerLogic.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISchedulerLogic.h",
+              "RelativeToolTip": "ISchedulerLogic.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-21T03:46:35.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HazardousFreight.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousFreight.cpp",
+              "RelativeDocumentMoniker": "HazardousFreight.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousFreight.cpp",
+              "RelativeToolTip": "HazardousFreight.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-18T16:59:05.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HazardousCargo.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousCargo.cpp",
+              "RelativeDocumentMoniker": "HazardousCargo.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousCargo.cpp",
+              "RelativeToolTip": "HazardousCargo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-18T16:51:44.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RefrigeratedFreight.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\RefrigeratedFreight.cpp",
+              "RelativeDocumentMoniker": "RefrigeratedFreight.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\RefrigeratedFreight.cpp",
+              "RelativeToolTip": "RefrigeratedFreight.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-18T14:56:01.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MegaCarrier.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MegaCarrier.cpp",
+              "RelativeDocumentMoniker": "MegaCarrier.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MegaCarrier.cpp",
+              "RelativeToolTip": "MegaCarrier.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T08:11:46.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PerishableCargo.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\PerishableCargo.cpp",
+              "RelativeDocumentMoniker": "PerishableCargo.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\PerishableCargo.cpp",
+              "RelativeToolTip": "PerishableCargo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-18T16:42:57.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAFgAAAAAAAAAAAASwEUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-14T07:16:19.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CargoStorage.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoStorage.cpp",
+              "RelativeDocumentMoniker": "CargoStorage.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoStorage.cpp",
+              "RelativeToolTip": "CargoStorage.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-18T16:17:20.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FreightFactory.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightFactory.cpp",
+              "RelativeDocumentMoniker": "FreightFactory.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightFactory.cpp",
+              "RelativeToolTip": "FreightFactory.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T07:54:39.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DestinationGroupLogic.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\DestinationGroupLogic.cpp",
+              "RelativeDocumentMoniker": "DestinationGroupLogic.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\DestinationGroupLogic.cpp",
+              "RelativeToolTip": "DestinationGroupLogic.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwEMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-21T03:29:08.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FreightCargoLoader.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightCargoLoader.cpp",
+              "RelativeDocumentMoniker": "FreightCargoLoader.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightCargoLoader.cpp",
+              "RelativeToolTip": "FreightCargoLoader.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-19T03:18:17.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FreightStorage.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightStorage.cpp",
+              "RelativeDocumentMoniker": "FreightStorage.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightStorage.cpp",
+              "RelativeToolTip": "FreightStorage.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-18T15:46:33.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Freight.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Freight.cpp",
+              "RelativeDocumentMoniker": "Freight.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Freight.cpp",
+              "RelativeToolTip": "Freight.cpp",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowDYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-14T07:00:00.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FreightFactoryRegistration.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightFactoryRegistration.cpp",
+              "RelativeDocumentMoniker": "FreightFactoryRegistration.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightFactoryRegistration.cpp",
+              "RelativeToolTip": "FreightFactoryRegistration.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-24T15:46:22.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CargoFactoryRegistration.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoFactoryRegistration.cpp",
+              "RelativeDocumentMoniker": "CargoFactoryRegistration.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoFactoryRegistration.cpp",
+              "RelativeToolTip": "CargoFactoryRegistration.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-24T16:17:38.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MiniMover.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MiniMover.cpp",
+              "RelativeDocumentMoniker": "MiniMover.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MiniMover.cpp",
+              "RelativeToolTip": "MiniMover.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T08:10:44.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SchedulerFactory.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\SchedulerFactory.cpp",
+              "RelativeDocumentMoniker": "SchedulerFactory.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\SchedulerFactory.cpp",
+              "RelativeToolTip": "SchedulerFactory.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-24T14:42:00.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CargoSerializer.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoSerializer.cpp",
+              "RelativeDocumentMoniker": "CargoSerializer.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoSerializer.cpp",
+              "RelativeToolTip": "CargoSerializer.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T10:49:17.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FreightSerializer.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightSerializer.cpp",
+              "RelativeDocumentMoniker": "FreightSerializer.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightSerializer.cpp",
+              "RelativeToolTip": "FreightSerializer.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-14T07:10:20.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Freight.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Freight.h",
+              "RelativeDocumentMoniker": "Freight.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Freight.h",
+              "RelativeToolTip": "Freight.h",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T06:54:28.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CargoFactory.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoFactory.h",
+              "RelativeDocumentMoniker": "CargoFactory.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoFactory.h",
+              "RelativeToolTip": "CargoFactory.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-24T15:33:55.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CargoCruiser.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoCruiser.h",
+              "RelativeDocumentMoniker": "CargoCruiser.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoCruiser.h",
+              "RelativeToolTip": "CargoCruiser.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-25T07:52:48.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Cargo.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Cargo.h",
+              "RelativeDocumentMoniker": "Cargo.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Cargo.h",
+              "RelativeToolTip": "Cargo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T06:55:00.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CsvParser.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CsvParser.cpp",
+              "RelativeDocumentMoniker": "CsvParser.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CsvParser.cpp",
+              "RelativeToolTip": "CsvParser.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-19T03:25:41.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ConsolidationLogic.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ConsolidationLogic.cpp",
+              "RelativeDocumentMoniker": "ConsolidationLogic.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ConsolidationLogic.cpp",
+              "RelativeToolTip": "ConsolidationLogic.cpp",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAYwE4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-24T15:06:32.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CargoCruiser.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoCruiser.cpp",
+              "RelativeDocumentMoniker": "CargoCruiser.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoCruiser.cpp",
+              "RelativeToolTip": "CargoCruiser.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T07:52:55.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ICargo.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ICargo.h",
+              "RelativeDocumentMoniker": "ICargo.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ICargo.h",
+              "RelativeToolTip": "ICargo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T08:21:12.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IFreight.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IFreight.h",
+              "RelativeDocumentMoniker": "IFreight.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IFreight.h",
+              "RelativeToolTip": "IFreight.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T08:23:09.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Prompt.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Prompt.h",
+              "RelativeDocumentMoniker": "Prompt.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Prompt.h",
+              "RelativeToolTip": "Prompt.h",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwB4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T06:56:01.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FileManager.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FileManager.cpp",
+              "RelativeDocumentMoniker": "FileManager.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FileManager.cpp",
+              "RelativeToolTip": "FileManager.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-14T07:09:37.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Cargo.cpp",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Cargo.cpp",
+              "RelativeDocumentMoniker": "Cargo.cpp",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\Cargo.cpp",
+              "RelativeToolTip": "Cargo.cpp",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-14T07:01:37.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IFreightStore.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IFreightStore.h",
+              "RelativeDocumentMoniker": "IFreightStore.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IFreightStore.h",
+              "RelativeToolTip": "IFreightStore.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-24T18:12:21.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IExpirableCargo.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IExpirableCargo.h",
+              "RelativeDocumentMoniker": "IExpirableCargo.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IExpirableCargo.h",
+              "RelativeToolTip": "IExpirableCargo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T08:33:19.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ISerializableFreight.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISerializableFreight.h",
+              "RelativeDocumentMoniker": "ISerializableFreight.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISerializableFreight.h",
+              "RelativeToolTip": "ISerializableFreight.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T10:23:34.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ConsolidationLogic.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ConsolidationLogic.h",
+              "RelativeDocumentMoniker": "ConsolidationLogic.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ConsolidationLogic.h",
+              "RelativeToolTip": "ConsolidationLogic.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-24T15:05:29.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CsvParser.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CsvParser.h",
+              "RelativeDocumentMoniker": "CsvParser.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CsvParser.h",
+              "RelativeToolTip": "CsvParser.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-19T03:25:08.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DestinationGroupLogic.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\DestinationGroupLogic.h",
+              "RelativeDocumentMoniker": "DestinationGroupLogic.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\DestinationGroupLogic.h",
+              "RelativeToolTip": "DestinationGroupLogic.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-21T03:28:56.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SchedulerGenerator.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\SchedulerGenerator.h",
+              "RelativeDocumentMoniker": "SchedulerGenerator.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\SchedulerGenerator.h",
+              "RelativeToolTip": "SchedulerGenerator.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T07:02:46.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ISharableCargo.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISharableCargo.h",
+              "RelativeDocumentMoniker": "ISharableCargo.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ISharableCargo.h",
+              "RelativeToolTip": "ISharableCargo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T08:32:25.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FreightCargoLoader.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightCargoLoader.h",
+              "RelativeDocumentMoniker": "FreightCargoLoader.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightCargoLoader.h",
+              "RelativeToolTip": "FreightCargoLoader.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-18T16:19:00.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FreightStorage.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightStorage.h",
+              "RelativeDocumentMoniker": "FreightStorage.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightStorage.h",
+              "RelativeToolTip": "FreightStorage.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-18T15:44:06.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CargoStorage.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoStorage.h",
+              "RelativeDocumentMoniker": "CargoStorage.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoStorage.h",
+              "RelativeToolTip": "CargoStorage.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-18T16:16:39.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ICargoStore.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ICargoStore.h",
+              "RelativeDocumentMoniker": "ICargoStore.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ICargoStore.h",
+              "RelativeToolTip": "ICargoStore.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-24T17:18:47.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CargoSerializer.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoSerializer.h",
+              "RelativeDocumentMoniker": "CargoSerializer.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\CargoSerializer.h",
+              "RelativeToolTip": "CargoSerializer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-25T09:30:07.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "FreightSerializer.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightSerializer.h",
+              "RelativeDocumentMoniker": "FreightSerializer.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightSerializer.h",
+              "RelativeToolTip": "FreightSerializer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T07:03:04.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "MegaCarrier.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MegaCarrier.h",
+              "RelativeDocumentMoniker": "MegaCarrier.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\MegaCarrier.h",
+              "RelativeToolTip": "MegaCarrier.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-25T07:53:46.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "FreightFactory.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightFactory.h",
+              "RelativeDocumentMoniker": "FreightFactory.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FreightFactory.h",
+              "RelativeToolTip": "FreightFactory.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-24T15:43:55.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IAssignCargoFreight.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IAssignCargoFreight.h",
+              "RelativeDocumentMoniker": "IAssignCargoFreight.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IAssignCargoFreight.h",
+              "RelativeToolTip": "IAssignCargoFreight.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T10:21:31.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "HazardousCargo.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousCargo.h",
+              "RelativeDocumentMoniker": "HazardousCargo.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousCargo.h",
+              "RelativeToolTip": "HazardousCargo.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T07:14:27.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "FileManager.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FileManager.h",
+              "RelativeDocumentMoniker": "FileManager.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\FileManager.h",
+              "RelativeToolTip": "FileManager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T07:13:02.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IValidatableCargo.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IValidatableCargo.h",
+              "RelativeDocumentMoniker": "IValidatableCargo.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\IValidatableCargo.h",
+              "RelativeToolTip": "IValidatableCargo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T08:41:48.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "PerishableCargo.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\PerishableCargo.h",
+              "RelativeDocumentMoniker": "PerishableCargo.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\PerishableCargo.h",
+              "RelativeToolTip": "PerishableCargo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T07:14:48.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ICapacityCheckFreight.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ICapacityCheckFreight.h",
+              "RelativeDocumentMoniker": "ICapacityCheckFreight.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\ICapacityCheckFreight.h",
+              "RelativeToolTip": "ICapacityCheckFreight.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-20T10:20:37.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "HazardousFreight.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousFreight.h",
+              "RelativeDocumentMoniker": "HazardousFreight.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\HazardousFreight.h",
+              "RelativeToolTip": "HazardousFreight.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T07:13:44.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "RefrigeratedFreight.h",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\RefrigeratedFreight.h",
+              "RelativeDocumentMoniker": "RefrigeratedFreight.h",
+              "ToolTip": "C:\\Users\\HUAWEI\\Desktop\\OOP_projectpart1\\OOP_projectpart1\\OOP_PROJ (2)\\OOP_PROJ\\OOP_PROJ\\RefrigeratedFreight.h",
+              "RelativeToolTip": "RefrigeratedFreight.h",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-12T07:14:03.892Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
